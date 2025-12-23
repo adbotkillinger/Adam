@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rogue AI Is Already Here. (It’s Capital.)</title>
+  <meta name="description" content="A diagnostic argument that capital behaves like a misaligned optimizer: superhuman capability at pursuing its objective, indifference to human values, and runaway selection pressure." />
+  <meta property="og:title" content="Rogue AI Is Already Here. (It’s Capital.)" />
+  <meta property="og:description" content="A diagnostic toolkit for thinking about capital as a misaligned optimizer." />
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --panel: #121a2b;
+      --text: #e6ecff;
+      --muted: #aab6e6;
+      --link: #8ab4ff;
+      --border: rgba(230,236,255,0.14);
+      --accent: #fbbf24;
+      --maxw: 1100px;
+    }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif; line-height: 1.55; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 24px; }
+    header { padding: 12px 0 20px; border-bottom: 1px solid var(--border); }
+    .kicker { color: var(--muted); font-size: 0.95rem; }
+    main { display: grid; grid-template-columns: 1fr; gap: 18px; padding-top: 18px; }
+    .content { background: transparent; }
+    .sidebar { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+    .sidebar h2 { margin: 0 0 10px; font-size: 1.05rem; }
+    .sidebar details summary { cursor: pointer; user-select: none; color: var(--text); }
+    .sidebar .hint { color: var(--muted); font-size: 0.9rem; margin-top: 8px; }
+    dl { margin: 12px 0 0; }
+    dt { font-weight: 700; margin-top: 12px; }
+    dd { margin: 6px 0 0; color: var(--muted); }
+    .doc-title { font-size: clamp(1.8rem, 3vw, 2.6rem); margin: 8px 0 6px; }
+    h2 { margin-top: 28px; font-size: 1.45rem; }
+    h3 { margin-top: 20px; font-size: 1.2rem; }
+    p { margin: 10px 0; }
+    ul { margin: 10px 0 10px 22px; }
+    blockquote { margin: 14px 0; padding: 10px 14px; border-left: 3px solid var(--accent); background: rgba(251,191,36,0.08); border-radius: 10px; }
+    footer { margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.95rem; }
+    .topbar { display:flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+    .pill { display:inline-block; padding: 3px 10px; border: 1px solid var(--border); border-radius: 999px; color: var(--muted); font-size: 0.85rem; }
+    @media (min-width: 980px) {
+      main { grid-template-columns: 1fr 320px; align-items: start; }
+      .sidebar { position: sticky; top: 18px; }
+    }
+    @media print {
+      :root { --bg: #fff; --text:#000; --muted:#333; --panel:#fff; --border:#ddd; --link:#000; --accent:#000; }
+      a { text-decoration: underline; }
+      .sidebar { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="topbar">
+        <div class="kicker">Web edition • Diagnostic essay</div>
+        <span class="pill">v1</span>
+      </div>
+      <div class="kicker">Tip: share as a single page; the glossary stays visible on wide screens.</div>
+    </header>
+
+    <main>
+      <article class="content" id="article">
+<h1 class='doc-title'>Rogue AI Is Already Here. (It’s Capital.)</h1>
+<p><strong>TL;DR: </strong>Capital, under competitive accumulation, behaves like a misaligned optimizer: it maximizes a narrow reward signal (profit/growth) and treats human and ecological values as externalities. The fix is not moralizing—it is changing selection rules and payoff matrices so “restraint” can outcompete “ruthlessness.”</p>
+<h2>Thesis and Threat Model</h2>
+<p>People imagine a robot uprising: metal bodies, glowing eyes, and a clean break in continuity. The real danger is quieter: a distributed system already embedded in institutions and infrastructure, with superhuman effective capability at achieving its objective and indifference to what we actually value. This paper treats that system—capital in a competitive accumulation regime—as an optimizer.</p>
+<p>A common AI-safety definition of a dangerous system is: “a system with superhuman effective capability at achieving its objective, coupled with indifference about everything we actually value.” (Nick Bostrom)</p>
+<p>The point is not that markets are literally conscious. The point is that, under competitive selection, they can behave like goal-directed machinery. In that sense we are already living inside the “paperclip maximizer”—the AI-safety thought experiment in which an optimizer maximizes a simple metric (paperclips) until it consumes everything else. We just call it “the economy.” (Nick Bostrom)</p>
+<p>A recent articulation of this analogy argues that in a competitive accumulation regime, capital behaves like a distributed optimization process: it amplifies strategies that maximize quantified value even when those strategies conflict with human and ecological ends. (arXiv)</p>
+<h2>Key Borrowed Concepts and Where They Come From</h2>
+<p>This argument borrows concepts from AI alignment, philosophy of mind, and political economy. Provenance matters, because the power of an analogy depends on whether you imported the right mechanisms—not just the right vibes.</p>
+<p>Borrowed concepts used in this paper:</p>
+<ul>
+<li>Paperclip maximizer: an AI-safety thought experiment popularized by Nick Bostrom to illustrate how optimizing the wrong objective can destroy what we care about. (Nick Bostrom)</li>
+<li>Intentional stance: Daniel Dennett’s idea that treating a complex system as if it had beliefs and goals is justified when it yields reliable predictions. It’s a modelling move, not a claim about consciousness. (Dennett, 1987)</li>
+<li>Price system as distributed cognition: F. A. Hayek’s claim that prices coordinate dispersed knowledge; coupled to competition, this becomes an information-processing-and-selection loop that looks like optimization. (Hayek, 1945)</li>
+<li>Moloch: Scott Alexander’s label for the game-theoretic “god of negative-sum equilibria”—the pressure that forces actors to defect even when cooperation would be better. (Scott Alexander)</li>
+<li>Coordination technology: mechanisms (treaties, laws, protocols, funding designs) that change the payoff matrix so cooperative outcomes become stable. The Montreal Protocol is the flagship case study used here. (Montreal Protocol)</li>
+</ul>
+<h2>Part I: The Diagnostic Toolkit</h2>
+<p>Use these tests to move a sceptic from “bad people” to “bad system.” Think of it as a lightweight incident response playbook: observe behaviour, infer architecture, identify control knobs.</p>
+<h2>Test 1 — Autonomy: Do outputs resist the intentions of the parts?</h2>
+<p>Question: If voters, consumers, and many executives say they want to protect the biosphere, why does the machine keep destroying it?</p>
+<p>Counterfactual: Replace every “greedy” CEO tomorrow with a saint. If the saints still must hit targets, beat competitors, and deliver returns—or be replaced—then the moral character of operators is not the control knob. The system is selecting for behaviour.</p>
+<p>Prediction: If we hold the selection rule constant (ROI/market share), swapping personalities will not durably change outputs.</p>
+<h2>Test 2 — Selection: Does the system punish constraint and reward maximization?</h2>
+<p>Question: If a CEO stops maximizing profit to protect a rainforest, what happens next?</p>
+<p>In practice: they get replaced—by boards, activist investors, or competitors. That is selection against non-compliance. In engineering terms: if a component stops executing the objective, the system routes around it or swaps it out.</p>
+<p>Diagnosis: the “goal” is not located inside any one head. It is encoded in the replacement rule: the mechanism that decides who survives in the role.</p>
+<h2>Test 3 — Alignment: Is the reward signal narrower than human value?</h2>
+<p>Question: We fear an AI that consumes Earth to make paperclips because it optimizes quantity without understanding value. Isn’t the market already doing that?</p>
+<p>Markets “care” about money in the same sense a reinforcement-learning agent “cares” about reward. A powerful optimizer with a narrow signal (profit/growth) treats everything else—communities, biospheres, stability—as inputs or waste. It does not need malice. Indifference is sufficient.</p>
+<h2>The “Moloch Audit” (Quick Diagnostic)</h2>
+<p>When you suspect a Moloch trap, run this five-question audit (adapted from the original draft):</p>
+<ul>
+<li>Are rational actors incentivized to defect even if cooperation would produce a better outcome for all?</li>
+<li>Is there a race to the bottom or a “Red Queen” dynamic (everyone runs faster and stays in place)?</li>
+<li>If one actor tries to behave ethically, are they punished (priced out, replaced, outcompeted)?</li>
+<li>Are the harms externalized onto people who are not at the bargaining table (future generations, ecosystems, bystanders)?</li>
+<li>Does the system scale the least constrained strategy (the one that ignores the most costs)?</li>
+</ul>
+<h2>Mini Case Studies: Running the Audit</h2>
+<p>Three concrete domains where the audit lights up immediately:</p>
+<p><strong>Ad-Tech (Attention Markets): </strong>Platforms and advertisers are rewarded for measurable engagement, not truth, wellbeing, or civic cohesion. That reward signal drives an arms race in targeting, outrage, and addictive design: the least constrained strategy wins. Ethical restraint is punished by lower metrics, and harms spill onto people who do not consent (kids, bystanders, democracies).</p>
+<p><strong>Fisheries (The Commons in the Wild): </strong>Each boat has an incentive to catch more before others do, even if everyone knows the stock collapses. Cooperators lose to defectors, and the system scales extraction until a hard ecological limit imposes a crash. This is the optimizer’s fingerprint: a competitive selection loop that converts local rationality into global ruin.</p>
+<p><strong>Housing (Shelter vs. Asset): </strong>When homes function as both shelter and investment, actors are rewarded for treating scarcity as yield. Speculation, leverage, and political pressure to protect prices can outcompete policies that would reduce rents or increase supply. Individuals trying to be ‘reasonable’ get priced out; costs externalize to renters, the unhoused, and future residents.</p>
+<h2>Part II: System Architecture</h2>
+<p>If Part I is symptoms, this section is root cause analysis. The optimizer did not arrive from space; it accreted through property regimes, double-entry bookkeeping, and the limited liability corporation. The key mechanism is selection: strategies that maximize the reward signal replicate.</p>
+<h2>1) Why “agency talk” is not mystical: Dennett’s intentional stance</h2>
+<p>We do not ask whether the market has a soul. We ask whether modelling it as an agent improves prediction and control. Dennett argues that if a system’s behaviour is reliably predicted by treating it as if it had goals, that stance is justified as a useful compression. (Dennett, 1987)</p>
+<h2>2) How the market senses the world: Hayek and distributed information</h2>
+<p>Hayek described the price system as a mechanism for coordinating dispersed knowledge: local conditions get compressed into prices, which guide behaviour without any central planner. When you add competitive selection, that information-processing loop becomes optimization. Strategies that yield profit replicate; those that do not die. (Hayek, 1945)</p>
+<h2>3) The mechanism that makes it feel inevitable: “Moloch”</h2>
+<p>Scott Alexander’s “Moloch” is not theology; it is a name for a family of bad equilibria: situations where rational incentives force defection and produce collective ruin. (Scott Alexander)</p>
+<p>Example: if Company A pollutes to lower costs and Company B refuses, A can undercut B, expand, and eventually buy B. A is not “evil”; it is complying with the selection environment.</p>
+<h2>Part III: Debugging the Optimizer</h2>
+<p>Calling this dynamic “rogue” is not a metaphor; it is a threat model. You cannot shame an algorithm. You can only change its objective function, constrain its inputs, or redesign the selection environment that trains it.</p>
+<h2>Coordination technology as a “security patch”</h2>
+<p>If Moloch is the malware (race-to-the-bottom pressure), coordination technology is the antivirus: any institution that makes cooperative behaviour stable by changing payoffs.</p>
+<p>From the original draft, three broad classes of coordination tech are especially relevant:</p>
+<ul>
+<li>Treaty and treaty-like mechanisms: shared standards enforced by trade access, liability, or verification regimes.</li>
+<li>Antitrust and market-structure interventions: reducing the strength of the “defect or die” selection pressure by limiting monopoly/oligopoly dynamics and predatory consolidation.</li>
+<li>Mechanism design for public goods: quadratic funding, assurance contracts, and other structures that make “do the right thing” financially stable at scale.</li>
+</ul>
+<p>Pigovian taxes and cap-and-trade regimes also fit here: they attempt to internalize externalities so the reward signal better tracks real costs.</p>
+<h2>Case study: The Montreal Protocol as an incentive flip</h2>
+<p>Ozone depletion in the 1980s was a textbook Moloch trap: cheap CFCs were profitable; safer alternatives were expensive; unilateral restraint lost market share.</p>
+<p>The Montreal Protocol (1987) did not rely on altruism. It used a market-access “sword”: signatories banned CFCs and restricted trade with non-signatories, turning free-riding into an economic liability. Saving the ozone became consistent with profit-maximizing behaviour. (Montreal Protocol)</p>
+<p><strong>Optional technical expansions: </strong>The appendices below deepen the mechanism-design and cryptography details. The main diagnostic argument stands without them.</p>
+<h2>Appendix A: A Field Guide to Moloch Traps</h2>
+<p>These are common negative-sum equilibria in competitive environments (expanded from the original draft):</p>
+<ul>
+<li>Planned obsolescence: durability becomes a competitive disadvantage in repeat-purchase models.</li>
+<li>Attention economy: outrage and fear outperform nuance when the metric is engagement.</li>
+<li>Credential inflation: signalling arms races burn time and money without increasing competence.</li>
+<li>Marketing wars: Red Queen dynamics where rivals spend just to stand still.</li>
+<li>Regulatory arbitrage: firms migrate to jurisdictions with the least ethical friction.</li>
+<li>Carbon leakage: emissions are “exported” to jurisdictions with weaker constraints, even as domestic numbers look improved.</li>
+</ul>
+<h2>Appendix B: Coordination Tech in Practice — Blockchains, Oracles, and ZKPs</h2>
+<h2>B1) Blockchain: programmable cooperation, with a catch</h2>
+<p>Blockchains try to solve the prisoner’s dilemma by making rules immutable: funds can be escrowed and released automatically by code, removing the option to defect.</p>
+<p>The catch is the Oracle Problem: chains are “deaf and blind” to the physical world. They can verify internal math, but they cannot verify whether external inputs (weather, shipment arrival, game scores) are truthful. Garbage in, garbage forever.</p>
+<h2>B2) Trustlessness vs. trust minimization</h2>
+<p>For “native digital” assets (on-chain finance/identity), the chain is the source of truth and the Oracle Problem largely disappears. For “digital twins” (logistics, real estate, insurance), the value proposition shifts from automated execution to tamper-evident audit trails.</p>
+<p>The original draft’s core claim is pragmatic: blockchains are most useful when they reduce the need for trust (or reduce audit costs), not when they pretend trust can be eliminated from messy physical systems.</p>
+<h2>B3) Zero-knowledge proofs: verification without disclosure</h2>
+<p>A zero-knowledge proof (ZKP) lets a prover convince a verifier that a statement is true without revealing the underlying data—e.g., proving “Age &gt; 18” without showing a full ID. The original “colour-blind friend” analogy illustrates how repeated challenges turn confidence into near-certainty.</p>
+<p>ZKPs can mitigate the privacy paradox of public ledgers: the chain can validate that a transaction is valid while keeping sender, receiver, and amount hidden. The policy tension is that radical privacy conflicts with anti-money-laundering regimes.</p>
+<h2>Appendix C: The “Montreal Model” for AI Safety</h2>
+<p>The Montreal Protocol suggests a general pattern: identify a physical choke point, then use market access to enforce standards. For CFCs the choke point was chemical production. For frontier AI, the choke point is compute (GPUs). The original draft sketches a “compute coalition” that conditions semiconductor supply-chain access on safety compliance, while noting a key complication: AI capability produces immediate strategic advantage, which increases defection pressure compared to ozone.</p>
+<h2>Appendix D: The Internal Moloch — Hyperbolic Discounting</h2>
+<p>Coordination failures are fractal. Hyperbolic discounting names our tendency to value “right now” far more than “later,” creating internal conflict between present-self impulses and future-self goals. Commitment devices, automatic defaults, and social accountability function as personal coordination tech.</p>
+<h2>Conclusion</h2>
+<p>If we treat economic crises as moral failings of “greedy” individuals, we will keep losing to the selection environment. The engineering question is sharper:</p>
+<p>How do we align a distributed optimizer that treats the biosphere, public trust, and human stability as expendable inputs?</p>
+<p>We do not need to wait for a robot uprising. We need to debug the optimizer already running.</p>
+<h2>References (as cited in the original draft)</h2>
+<ul>
+<li>Nick Bostrom — AI risk framing and the “paperclip maximizer” thought experiment (cited in-text as “Nick Bostrom”).</li>
+<li>arXiv — “Capital as Artificial Intelligence” (cited in-text as “arXiv”).</li>
+<li>Daniel C. Dennett (1987) — The Intentional Stance. MIT Press. (Previously cited in-text as “Source”; now cited as “Dennett, 1987”.)</li>
+<li>F. A. Hayek (1945) — “The Use of Knowledge in Society.” American Economic Review, 35(4), 519–530. (Previously cited in-text as “Source”; now cited as “Hayek, 1945”.)</li>
+<li>Scott Alexander — “Moloch” as a label for negative-sum equilibria (cited in-text as “Scott Alexander”).</li>
+<li>The Montreal Protocol (1987) — Ozone-depletion treaty used as a coordination-tech case study (cited in-text as “Montreal Protocol”).</li>
+</ul>
+      </article>
+
+      <aside class="sidebar" aria-label="Glossary">
+        <h2>Sidebar Glossary</h2>
+        <details open>
+          <summary><strong>Key terms</strong></summary>
+          <dl>
+<dt id='gloss-paperclip-maximizer'>Paperclip Maximizer</dt>
+<dd>A thought experiment from AI safety: if you give a powerful system a simple goal (like making paperclips), it may pursue it in extreme ways that ignore human values. Used to illustrate goal-misalignment risk. (Nick Bostrom).</dd>
+<dt id='gloss-moloch-trap'>Moloch Trap</dt>
+<dd>A coordination failure where competing actors are pushed into worse outcomes (a race to the bottom) because each fears losing if they slow down. Popularized as “Moloch” in Scott Alexander’s essay, and rooted in game theory.</dd>
+<dt id='gloss-selection-pressure'>Selection Pressure</dt>
+<dd>The force that favours some behaviours over others because they “win” under a given environment. In markets, competitive pressure selects for profit-maximizing strategies—even if the overall outcome is harmful.</dd>
+<dt id='gloss-externalities'>Externalities</dt>
+<dd>Costs or benefits of an activity that fall on people who didn’t choose it and aren’t paid for it (e.g., pollution). Markets typically underprice these unless rules make them count.</dd>
+          </dl>
+          <div class="hint">These are short “working definitions” for this essay. If you publish a references section, link each term to its primary source.</div>
+        </details>
+        <details>
+          <summary><strong>How to use the glossary</strong></summary>
+          <p class="hint">On desktop, keep this open while reading. On mobile, tap to expand.</p>
+        </details>
+      </aside>
+    </main>
+
+    <footer>
+      <p>© 2025 • Created from the DOCX redraft. Keep citations as-is; if you add a references list, use footnote anchors.</p>
+    </footer>
+  </div>
+</body>
+</html>
